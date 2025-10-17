@@ -1,0 +1,76 @@
+Algoritmo "semnome"l
+
+Var
+atividade: inteiro
+
+// Variaveis atividade 1
+nota1,nota2,nota3,nota4,nota5,nota6,nota7,nota8: real
+mediaBimestre1, mediaBimestre2,mediaBimestre3,mediaBimestre4:real
+mediaSemestre1,mediaSemestre2:real
+mediaFinal: real
+
+// Variaveis atividade 2
+celcius,fahrenheit, kelvin:real
+
+Inicio
+escreval("Seelecio ena  atiidadde")
+escreval("atviidade 01: ")
+escreval("atviidade 02: ")
+leia(atividade)
+
+escolha (atividade)
+caso 1
+  escreval("Digite a nota 1:")
+  leia(nota1)
+  escreval("Digite a nota 2:")
+  leia(nota2)
+  escreval("Digite a nota 3:")
+  leia(nota3)
+  escreval("Digite a nota 4:")
+  leia(nota4)
+  escreval("Digite a nota 5:")
+  leia(nota5)
+  escreval("Digite a nota 6:")
+  leia(nota6)
+  escreval("Digite a nota 7:")
+  leia(nota7)
+  escreval("Digite a nota 8:")
+  leia(nota8)
+
+  //Primeiro semestre
+  mediaBimestre1 <- (nota1 + nota2)/2
+  mediaBimestre2 <- (nota3 + nota4)/2
+  mediaSemestre1 <- (mediaBimestre1 + mediaBimestre2) / 2
+
+  //Segundo Bimestre
+  mediaBimestre3 <- (nota5 + nota6)/2
+  mediaBimestre4 <- (nota7 + nota8)/2
+  mediaSemestre2 <- (mediaBimestre3 + mediaBimestre2) / 2
+
+  //media Final
+  mediaFinal <- (mediaSemestre1 + mediaSemestre2) / 2
+
+  //Exibir as medias
+  escreval("Bimestre 1: ", mediaBimestre1)
+  escreval("Bimestre 2: ", mediaBimestre2)
+  escreval("Semestre 1: ", mediaSemestre1)
+  escreval("--------")
+  escreval("Bimestre 3: ", mediaBimestre3)
+  escreval("Bimestre 4: ", mediaBimestre4)
+  escreval("Semestre 2: ", mediaSemestre2)
+  escreval("--------")
+  escreval("Media final: ", mediaFinal)
+caso 2
+  escreva("Digite um temperatura em celcius (?C):")
+  leia(celcius)
+
+  fahrenheit <- (celcius * 9/5) + 32
+  kelvin <- celcius + 273.15
+
+  escreval("Temperatura em celcius: ", celcius,"?C")
+  escreval("Temperatura em fahrenheit: ", fahrenheit, "?F")
+  escreval("Temperatura em kelvin: ", kelvin,"?K")
+outrocaso
+escreva("Selecione a atividade 1 ou 2")
+fimescolha
+Fimalgoritmo
